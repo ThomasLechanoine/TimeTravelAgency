@@ -1,5 +1,3 @@
-Thomas Lechanoine et Luther Mengata
-
 # TimeTravel Agency - Webapp Interactive
 Webapp pour une agence de voyage temporel fictive, créée avec IA générative.
 
@@ -11,9 +9,10 @@ Webapp pour une agence de voyage temporel fictive, créée avec IA générative.
 
 ## ✨ Features
 - Landing page interactive
-- Galerie de destinations temporelles
+- Galerie et détails des destinations temporelles
 - Chatbot IA conversationnel
 - Quiz de recommandations personnalisées
+- Formulaire de contact
 
 ## 🤖 IA Utilisées
 - Code : Lovable (Claude 3.5 Sonnet), GitHub Copilot (Gemini 3 Pro)

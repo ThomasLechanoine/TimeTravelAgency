@@ -328,9 +328,6 @@ const Quiz = () => {
                 </div>
 
                 <div className="flex gap-4 pt-2">
-                  <Button variant="outline" className="flex-1" onClick={() => window.location.reload()}>
-                    Refaire le quiz
-                  </Button>
                   <Button className="flex-1 gap-2" onClick={() => navigate(`/destination/${recommendation?.slug}`)}>
                     Voir les détails <ArrowRight className="w-4 h-4" />
                   </Button>
