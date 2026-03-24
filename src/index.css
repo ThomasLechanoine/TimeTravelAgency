@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 7%;
+    --foreground: 0 0% 96%;
+
+    --card: 240 9% 13%;
+    --card-foreground: 0 0% 96%;
+
+    --popover: 240 9% 13%;
+    --popover-foreground: 0 0% 96%;
+
+    --primary: 46 64% 52%;
+    --primary-foreground: 0 0% 7%;
+
+    --secondary: 29 57% 46%;
+    --secondary-foreground: 0 0% 96%;
+
+    --muted: 240 9% 13%;
+    --muted-foreground: 0 0% 63%;
+
+    --accent: 240 9% 20%;
+    --accent-foreground: 0 0% 96%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 9% 20%;
+    --input: 240 9% 20%;
+    --ring: 46 64% 52%;
+
+    --radius: 0.75rem;
+
+    --glow-cyan: 46 64% 52%;
+    --glow-purple: 29 57% 46%;
+    --surface-glass: 240 9% 13%;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Space Grotesk', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-body);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-body {
+    font-family: var(--font-body);
+  }
+
+  .glass {
+    @apply bg-muted/40 backdrop-blur-xl border border-border/50;
+  }
+
+  .glow-cyan {
+    box-shadow: 0 0 20px hsl(var(--glow-cyan) / 0.3), 0 0 60px hsl(var(--glow-cyan) / 0.1);
+  }
+
+  .glow-purple {
+    box-shadow: 0 0 20px hsl(var(--glow-purple) / 0.3), 0 0 60px hsl(var(--glow-purple) / 0.1);
+  }
+
+  .glow-text-cyan {
+    text-shadow: 0 0 20px hsl(var(--glow-cyan) / 0.5);
+  }
+
+  .glow-text-purple {
+    text-shadow: 0 0 20px hsl(var(--glow-purple) / 0.5);
+  }
+
+  .gradient-primary {
+    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)));
+  }
+
+  .gradient-text {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)));
+  }
+}
